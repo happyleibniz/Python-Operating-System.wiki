@@ -7,7 +7,8 @@
 
 ## Installation Guide
 1. Install python: https://python.org/
-2. Install requirements (
+2. Clone or just download repository
+3. Install requirements (
 requirements:
 
 hidapi     0.14.0 (prefer latest, not optional in the Rewrite Folder(./ReWrite/main.py))
