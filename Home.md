@@ -11,17 +11,17 @@
 3. Install requirements (
 requirements:
 
-hidapi     0.14.0 (prefer latest, not optional in the Rewrite Folder(./ReWrite/main.py))
+`hidapi`     0.14.0 (prefer latest, not optional in the Rewrite Folder(./ReWrite/main.py))
 
-keyboard   0.13.5 (prefer latest, not optional in the Rewrite Folder(./ReWrite/main.py))
+`keyboard`   0.13.5 (prefer latest, not optional in the Rewrite Folder(./ReWrite/main.py))
 
-pip        23.2.1 (prefer latest)
+`pip`        23.2.1 (prefer latest)
 
-pygame     2.5.2 (prefer latest, not optional in the Rewrite Folder(./ReWrite/main.py))
+`pygame`     2.5.2 (prefer latest, not optional in the Rewrite Folder(./ReWrite/main.py))
 
-pyglet     2.0.10 (prefer latest)
+`pyglet`     2.0.10 (prefer latest)
 
-setuptools 69.5.1 (prefer latest)
+`setuptools` 69.5.1 (prefer latest)
 )
 
 ⬇️ copy this to terminal
