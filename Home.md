@@ -1,0 +1,30 @@
+# Welcome to the Python-Operating-System wiki!
+
+### our Discord server:https://discord.gg/2fvuvT5nRm /[discord server](https://discord.gg/2fvuvT5nRm)
+### another Discord server (abandoned) 👎 : https://discord.gg/Z8spmJAyYC /[discord server (abandoned)](https://discord.gg/Z8spmJAyYC)
+
+## Installation Guide
+1. Install python: https://python.org/
+2. Install requirements (
+requirements:
+
+hidapi     0.14.0 (prefer latest, not optional in the Rewrite Folder(./ReWrite/main.py))
+
+keyboard   0.13.5 (prefer latest, not optional in the Rewrite Folder(./ReWrite/main.py))
+
+pip        23.2.1 (prefer latest)
+
+pygame     2.5.2 (prefer latest, not optional in the Rewrite Folder(./ReWrite/main.py))
+
+pyglet     2.0.10 (prefer latest)
+
+setuptools 69.5.1 (prefer latest)
+
+⬇️ copy this to terminal
+```bash
+pip install pyglet
+```
+⬇️ copy this to terminal(for ./Rewrite/main.py)
+```bash
+pip install pyglet keyboard hidapi pygame
+```
