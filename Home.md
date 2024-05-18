@@ -21,6 +21,7 @@ pygame     2.5.2 (prefer latest, not optional in the Rewrite Folder(./ReWrite/ma
 pyglet     2.0.10 (prefer latest)
 
 setuptools 69.5.1 (prefer latest)
+)
 
 ⬇️ copy this to terminal
 ```bash
