@@ -51,6 +51,11 @@ __You can [fork](https://github.com/happyleibniz/Python-Opreating-System/fork) t
 
 😚 __If you have any questions or suggestions, please raise an issue or submit a pull request on our [GitHub](https://github.com/happyleibniz/Python-Opreating-System/issue) page.__ 😚
 
+__You can also contact email:__
+
+www@xyehr.cn
+support@xyehr.cn
+
 ## Discord
 
 Our Discord server:https://discord.gg/2fvuvT5nRm /[discord server](https://discord.gg/2fvuvT5nRm)
