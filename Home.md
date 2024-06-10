@@ -6,14 +6,12 @@
 
 ## Installation Guide
 
-1. __ Install python: __ 
-
-https://python.org/
+1. __Install python: __ https://python.org/
 
 2. __Clone or just download repository__
 
-3. __Install requirements (
-requirements:__
+3. __Install requirements__ (
+requirements:
 
 `hidapi`     0.14.0 (prefer latest, not optional in the Rewrite Folder(./ReWrite/main.py))
 
