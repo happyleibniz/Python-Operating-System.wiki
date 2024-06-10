@@ -1,4 +1,7 @@
-# Welcome to the Python-Operating-System wiki!
+# Python-Operating-System Wiki
+
+:tada: Welcome to Python-Operating-System Wiki! :tada:
+
 
 ## Discord
 
