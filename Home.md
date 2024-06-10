@@ -56,8 +56,4 @@ __You can also contact email:__
 www@xyehr.cn
 support@xyehr.cn
 
-[Website](www.xyehr.cn)
-
-[Discord Server](https://discord.gg/2fvuvT5nRm)
-
-[Twitter](https://x.com/Python_OS)
+[Website](www.xyehr.cn) · [Discord Server](https://discord.gg/2fvuvT5nRm) · [Twitter](https://x.com/Python_OS)
