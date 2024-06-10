@@ -35,6 +35,13 @@ pip install pyglet
 pip install pyglet keyboard hidapi pygame
 ```
 
+## Project Structure
+
+>
+>
+>
+>
+
 ## Discord
 
 Our Discord server:https://discord.gg/2fvuvT5nRm /[discord server](https://discord.gg/2fvuvT5nRm)
