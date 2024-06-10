@@ -62,6 +62,6 @@ support@xyehr.cn
 
 __This project uses the MIT protocol__
 
-- ©️ Dev-Huang1 2024
+- __©️ Dev-Huang1 2024__
 
-- ©️ happyleibniz 2024
+- __©️ happyleibniz 2024__
