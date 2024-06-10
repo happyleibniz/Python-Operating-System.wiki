@@ -1,9 +1,8 @@
 # Welcome to the Python-Operating-System wiki!
 
 ## Discord
- our Discord server:https://discord.gg/2fvuvT5nRm /[discord server](https://discord.gg/2fvuvT5nRm)
 
- another Discord server (abandoned) 👎 : https://discord.gg/Z8spmJAyYC /[discord server (abandoned)](https://discord.gg/Z8spmJAyYC)
+Our Discord server:https://discord.gg/2fvuvT5nRm /[discord server](https://discord.gg/2fvuvT5nRm)
 
 ## Installation Guide
 1. Install python: https://python.org/
