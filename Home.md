@@ -7,11 +7,6 @@
 ## Table-of-contents
 
 
-
-## Discord
-
-Our Discord server:https://discord.gg/2fvuvT5nRm /[discord server](https://discord.gg/2fvuvT5nRm)
-
 ## Installation Guide
 1. Install python: https://python.org/
 2. Clone or just download repository
@@ -39,3 +34,7 @@ pip install pyglet
 ```bash
 pip install pyglet keyboard hidapi pygame
 ```
+
+## Discord
+
+Our Discord server:https://discord.gg/2fvuvT5nRm /[discord server](https://discord.gg/2fvuvT5nRm)
