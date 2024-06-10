@@ -4,6 +4,10 @@
 
 __Here is an encyclopedia of some of the issues and how to use and develop__
 
+# Overview
+
+:star: PythonOS is a simple operating system designed and developed using the Python programming language. All the code is open source, concise and clear, and takes up very little memory. :star:
+
 ## Discord
 
 Our Discord server:https://discord.gg/2fvuvT5nRm /[discord server](https://discord.gg/2fvuvT5nRm)
