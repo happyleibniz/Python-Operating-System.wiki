@@ -2,11 +2,13 @@
 
 :tada: __Welcome to Python-Operating-System Wiki!__ :tada:
 
-😊__Here is an encyclopedia of some of the issues and how to use and develop__😜
+😊 __Here is an encyclopedia of some of the issues and how to use and develop__ 😜
 
 ## Installation Guide
 
-1. __Install python: __ https://python.org/
+1. __ Install python: __ 
+
+https://python.org/
 
 2. __Clone or just download repository__
 
