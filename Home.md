@@ -4,12 +4,12 @@
 
 😊__Here is an encyclopedia of some of the issues and how to use and develop__😜
 
-## Table-of-contents
-
-
 ## Installation Guide
+
 1. Install python: https://python.org/
+
 2. Clone or just download repository
+
 3. Install requirements (
 requirements:
 
