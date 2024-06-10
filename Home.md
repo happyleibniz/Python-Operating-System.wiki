@@ -6,7 +6,7 @@
 
 ## Installation Guide
 
-1. __Install python: __https://python.org/
+1. __Install python: __ https://python.org/
 
 2. __Clone or just download repository__
 
