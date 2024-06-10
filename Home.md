@@ -43,6 +43,10 @@ pip install pyglet keyboard hidapi pygame
 > -
 > -
 
+## Contribute 
+
+__You can [fork](https://github.com/happyleibniz/Python-Opreating-System/fork) the project to your repository, make changes, and then pull it over__ 😊 🎉
+
 ## Discord
 
 Our Discord server:https://discord.gg/2fvuvT5nRm /[discord server](https://discord.gg/2fvuvT5nRm)
