@@ -57,3 +57,11 @@ www@xyehr.cn
 support@xyehr.cn
 
 [Website](www.xyehr.cn) · [Discord Server](https://discord.gg/2fvuvT5nRm) · [Twitter](https://x.com/Python_OS)
+
+## License
+
+__This project uses the MIT protocol__
+
+- ©️ Dev-Huang1 2024
+
+- ©️ happyleibniz 2024
