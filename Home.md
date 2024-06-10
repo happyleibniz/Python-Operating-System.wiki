@@ -6,12 +6,12 @@
 
 ## Installation Guide
 
-1. Install python: https://python.org/
+1. __Install python: __https://python.org/
 
-2. Clone or just download repository
+2. __Clone or just download repository__
 
-3. Install requirements (
-requirements:
+3. __Install requirements (
+requirements:__
 
 `hidapi`     0.14.0 (prefer latest, not optional in the Rewrite Folder(./ReWrite/main.py))
 
@@ -26,11 +26,11 @@ requirements:
 `setuptools` 69.5.1 (prefer latest)
 )
 
-⬇️ copy this to terminal
+⬇️ __Copy this to terminal__
 ```bash
 pip install pyglet
 ```
-⬇️ copy this to terminal(for ./Rewrite/main.py)
+⬇️ __Copy this to terminal(for ./Rewrite/main.py)__
 ```bash
 pip install pyglet keyboard hidapi pygame
 ```
