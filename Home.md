@@ -2,7 +2,7 @@
 
 :tada: __Welcome to Python-Operating-System Wiki!__ :tada:
 
-__Here is an encyclopedia of some of the issues and how to use and develop__
+😊__Here is an encyclopedia of some of the issues and how to use and develop__😜
 
 ## Table-of-contents
 
