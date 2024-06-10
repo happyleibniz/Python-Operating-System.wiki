@@ -2,7 +2,9 @@
 __Pyglet Edition(rewrite):__
 
 ![Screenshot 2024-05-26 220327](https://github.com/happyleibniz/Python-Operating-System/assets/121920485/b65a99c2-4dd0-4f8f-b283-d7a6b1f13ecc)
+
 ![Screenshot 2024-05-26 220321](https://github.com/happyleibniz/Python-Operating-System/assets/121920485/9d326503-7eb9-4e87-9a81-aea6aebe03b4)
+
 ![Screenshot 2024-05-26 220313](https://github.com/happyleibniz/Python-Operating-System/assets/121920485/f7844d03-cf86-44db-b526-043a88f13a19)
 
 __Pyglet Edition:__
