@@ -37,10 +37,10 @@ pip install pyglet keyboard hidapi pygame
 
 ## Project Structure
 
->
->
->
->
+> -
+> -
+> -
+> -
 
 ## Discord
 
