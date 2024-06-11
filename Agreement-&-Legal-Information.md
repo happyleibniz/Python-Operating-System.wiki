@@ -1,5 +1,3 @@
-# Agreement & Legal Information
-
 ## Introduction
 
 __PythonOS is an open source project developed by [Dev.Huang](https://github.com/Dev-Huang1) & [Happyleibniz](https://github.com/happyleibniz), using Python to simulate and innovate operating systems.__
