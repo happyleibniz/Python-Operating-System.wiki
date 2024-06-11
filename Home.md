@@ -65,3 +65,6 @@ __This project uses the MIT protocol__
 - __©️ [Dev-Huang1](https://github.com/Dev-Huang1) 2024__
 
 - __©️ [happyleibniz](https://github.com/happyleibniz) 2024__
+
+
+Read our __[Agreement & Legal Information](https://github.com/happyleibniz/Python-Operating-System/wiki/Agreement-&-Legal-Information)__
