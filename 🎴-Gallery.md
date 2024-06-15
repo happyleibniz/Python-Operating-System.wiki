@@ -1,4 +1,4 @@
-## Gallery:
+## 🎴 Gallery:
 __Pyglet Edition(rewrite):__
 
 ![Screenshot 2024-05-26 220327](https://github.com/happyleibniz/Python-Operating-System/assets/121920485/b65a99c2-4dd0-4f8f-b283-d7a6b1f13ecc)
